@@ -4,4 +4,4 @@ My personal site lives at [vishant.me](https://vishant.me/). This repository is 
 
 - [Explore the desktop](https://vishant.me/)
 - [Read my portfolio](https://vishant.me/portfolio/)
-- [Browse the website source](https://github.com/vishant-kataria/My-Website-vishant.me)
+- [Browse the website source](https://github.com/vishant-kataria/vishant-os)
